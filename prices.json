@@ -1,4 +1,4 @@
-{"updated":"2026-11-29T00:35:34+00:00","items":[{"id":"wood","c":"energy","n":"Malka","u":"€/m³","p":41.5,"t":"skaldīta, beramā, ss.lv 58 sludin.","d":"2026-11-29"},
+{"updated":"2026-11-29T00:37:46+00:00","items":[{"id":"wood","c":"energy","n":"Malka","u":"€/m³","p":41.5,"t":"skaldīta, beramā, ss.lv 58 sludin.","d":"2026-11-29"},
 {"id":"briq","c":"energy","n":"Briketes","u":"€/t","p":310.0,"t":"kokskaidu, ss.lv 90 sludin.","d":"2026-11-29"},
 {"id":"pellet","c":"energy","n":"Granulas","u":"€/t","p":330.0,"t":"koksnes, ss.lv 90 sludin.","d":"2026-11-29"},
 {"id":"gas","c":"energy","n":"Dabasgāze","u":"c/kWh","p":8.12,"t":"mājsaimniecībām, ar nodokļiem, Eurostat 2026. 1. pusg.","d":"2026-11-29","v":8.26},
@@ -13,8 +13,8 @@
 {"id":"apples","c":"food","n":"Āboli","u":"€/kg","p":1.99,"t":"Barbora, 9 preču mediāna","d":"2026-11-29"},
 {"id":"buckwh","c":"food","n":"Griķi","u":"€/kg","p":2.77,"t":"Barbora, 13 preču mediāna","d":"2026-11-29"},
 {"id":"coffee","c":"food","n":"Malta kafija","u":"€/kg","p":19.98,"t":"Barbora, 35 preču mediāna","d":"2026-11-29"},
-{"id":"ps5","c":"tech","n":"PlayStation 5 Slim Digital","u":"€","p":949.99,"t":"vecie dati","d":"2026-11-29"},
-{"id":"iphone","c":"tech","n":"iPhone 17 256GB","u":"€","p":1079.0,"t":"vecie dati","d":"2026-11-29"},
-{"id":"airpods","c":"tech","n":"AirPods Pro 3","u":"€","p":239.0,"t":"vecie dati","d":"2026-11-29"},
+{"id":"ps5","c":"tech","n":"PlayStation 5 Slim Digital","u":"€","p":1061.37,"t":"Dateks","d":"2026-11-29"},
+{"id":"iphone","c":"tech","n":"iPhone 17 256GB","u":"€","p":1153.39,"t":"Dateks","d":"2026-11-29"},
+{"id":"airpods","c":"tech","n":"AirPods Pro 3","u":"€","p":267.48,"t":"Dateks","d":"2026-11-29"},
 {"id":"tv55","c":"tech","n":"TV 55\" Mini LED","u":"€","p":499.0,"t":"vecie dati","d":"2026-11-29"},
 {"id":"switch2","c":"tech","n":"Nintendo Switch 2","u":"€","p":658.99,"t":"vecie dati","d":"2026-11-29"}]}
