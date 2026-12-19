@@ -1,4 +1,4 @@
-{"updated":"2026-12-19T12:57:44+00:00","items":[{"id":"wood","c":"energy","n":"Malka","u":"€/m³","p":42.0,"t":"skaldīta, beramā, ss.lv 47 sludin.","d":"2026-12-19","v":41.0},
+{"updated":"2026-12-19T18:53:09+00:00","items":[{"id":"wood","c":"energy","n":"Malka","u":"€/m³","p":42.0,"t":"skaldīta, beramā, ss.lv 46 sludin.","d":"2026-12-19","v":41.0},
 {"id":"briq","c":"energy","n":"Briketes","u":"€/t","p":310.0,"t":"kokskaidu, ss.lv 90 sludin.","d":"2026-12-19"},
 {"id":"pellet","c":"energy","n":"Granulas","u":"€/t","p":320.0,"t":"koksnes, ss.lv 90 sludin.","d":"2026-12-19","v":325.0},
 {"id":"gas","c":"energy","n":"Dabasgāze","u":"c/kWh","p":8.12,"t":"mājsaimniecībām, ar nodokļiem, Eurostat 2026. 1. pusg.","d":"2026-12-19","v":8.26},
